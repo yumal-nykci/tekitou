@@ -3,3 +3,13 @@
     justify-content: center;
     gap: 16px;
 }
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+  
+  #layoutContainer {
+    width: 100%;
+    height: 100vh;
+  }
